@@ -12,4 +12,3 @@ solution/include/secrets.h
 # Logs
 *.log
 
-# Hook scripts must keep LF line endings
