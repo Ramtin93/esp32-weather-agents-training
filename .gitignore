@@ -1,0 +1,15 @@
+# PlatformIO
+.pio/
+.vscode/.browse.c_cpp.db*
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch/
+
+# Secrets: NEVER commit
+include/secrets.h
+solution/include/secrets.h
+
+# Logs
+*.log
+
+# Hook scripts must keep LF line endings
